@@ -124,6 +124,6 @@ All 9 tests pass.
 
 ## 8. LeetCode evidence and video
 
-- **Accepted submission:** ![Accepted](evidence/accepted.png)  <!-- TODO: add screenshot evidence/accepted.png -->
-- **Submission link:** TODO
-- **Video (3-5 min, screen recording):** TODO, paste unlisted YouTube / Google Drive link here
+- **Accepted submission:** ![Accepted](evidence/accepted.png)
+- **Submission link:** https://leetcode.com/problems/course-schedule/submissions/2215257912/
+- **Video (3-5 min, screen recording):** https://drive.google.com/file/d/1mJc0KFLafGMdTKUrtBc186Z3DKUx0JZt/view?usp=sharing

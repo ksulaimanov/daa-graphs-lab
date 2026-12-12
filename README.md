@@ -33,9 +33,9 @@ java SolutionTest
 
 | Task | Video |
 |---|---|
-| 1 | TODO |
-| 2 | TODO |
-| 3 | TODO |
+| 1 | [Watch](https://drive.google.com/file/d/16TwKry2lp2Z3IakHmOIBS8LNnjH3_0Up/view?usp=sharing) |
+| 2 | [Watch](https://drive.google.com/file/d/1db_AUe2DOHdAOzCNmIYSZy0p_g3p79A1/view?usp=sharing) |
+| 3 | [Watch](https://drive.google.com/file/d/1mJc0KFLafGMdTKUrtBc186Z3DKUx0JZt/view?usp=sharing) |
 
 ## Resources
 
